@@ -2,7 +2,7 @@
   "name": "lazydocs",
   "package": "lazydocs",
   "version": "1.0.0",
-  "title": "مكتبة lazydocs — مكتبة lazydocs للغة APL للغة APL",
+  "title": "مكتبة lazydocs للغة APL",
   "description": "مكتبة lazydocs للغة APL. كلمات عربية للغة APL تلف حزمة lazydocs.",
   "entry": "lazydocs_funcs.py",
   "license": "PSF-2.0",
