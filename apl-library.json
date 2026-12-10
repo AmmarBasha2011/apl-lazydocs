@@ -1,20 +1,20 @@
 {
-  "name": "lazydocs",
-  "package": "lazydocs",
-  "version": "1.0.0",
-  "title": "مكتبة lazydocs للغة APL",
-  "description": "مكتبة lazydocs للغة APL. كلمات عربية للغة APL تلف حزمة lazydocs.",
-  "entry": "lazydocs_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "lazydocs"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "lazydocs"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-lazydocs"
+ "name": "lazydocs",
+ "package": "lazydocs",
+ "version": "1.0.0",
+ "title": "مكتبة lazydocs للغة APL",
+ "description": "توليد توثيق Markdown من التوصيفات بأسماء عربية: قراءة الدوال وإخراج المستند.",
+ "entry": "lazydocs_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "lazydocs"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "lazydocs"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-lazydocs"
 }
